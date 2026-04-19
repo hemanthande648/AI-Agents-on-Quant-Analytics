@@ -1,0 +1,21 @@
+# Core
+numpy>=1.26
+pandas>=2.2
+scipy>=1.12
+matplotlib>=3.8
+seaborn>=0.13
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.6
+python-dotenv>=1.0
+
+# Market data (optional; script falls back to synthetic if unavailable)
+yfinance>=0.2.38
+
+# RL (optional; heavy)
+# gymnasium>=0.29
+# stable-baselines3>=2.3
+# torch>=2.2
+
+# ML baselines (optional)
+# xgboost>=2.0
